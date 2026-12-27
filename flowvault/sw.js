@@ -1,4 +1,4 @@
-const cache='flowvault-vmy503fri';
+const cache='flowvault-vfv8gojo27';
 const files=["./FlowVault-Lecteur.zip","./app192.svg","./app512.png","./atelier.css","./icon.svg","./index.html","./manifest.webmanifest","./module-E3YPMMI7.js","./module-JQX27TEC.js","./module-VWKP6XAA.js","./module-YYXZM2WG.js","./module-ZNPRGBKL.js","./orbit.webp","./ort-wasm-simd-threaded.mjs","./studio.js","./text.woff2","./logos/chatgpt.svg","./logos/claude-code.svg","./logos/claude.svg","./logos/codex.svg","./logos/cursor.svg","./logos/discord.svg","./logos/gemini.svg","./logos/google.svg","./logos/grok.svg","./logos/vscode.svg"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(cache).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('flowvault-v')&&k!==cache).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
